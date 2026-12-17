@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Harshdeep Singh — blue team engineer. SOC automation, DFIR, SIEM/SOAR, DevSecOps.">
+  <title>Harshdeep Singh — blue team engineer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05080d"/>
+      <stop offset="0.55" stop-color="#0a1018"/>
+      <stop offset="1" stop-color="#060a11"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.18" cy="0.1" r="0.75">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.92" cy="0.95" r="0.6">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="0.35" stop-color="#22d3ee"/>
+      <stop offset="0.62" stop-color="#e8eef7"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+      <animate attributeName="x1" values="-1.4;1.4;-1.4" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2.8;0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#5eead4" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#22d3ee" fill-opacity="0.11"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="1280" height="360" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="360" fill="url(#bg)"/>
+    <rect width="1280" height="360" fill="url(#grid)"/>
+    <rect x="700" y="0" width="580" height="360" fill="url(#dots)"/>
+    <rect width="1280" height="360" fill="url(#glowA)"/>
+    <rect width="1280" height="360" fill="url(#glowB)"/>
+
+    <!-- accent edge + slow scan -->
+    <rect x="0" y="0" width="4" height="360" fill="#22d3ee" opacity="0.55"/>
+    <rect x="0" y="0" width="4" height="360" fill="#22d3ee" opacity="0.25" filter="url(#soft)"/>
+    <g opacity="0.5">
+      <rect x="0" y="0" width="240" height="360" fill="url(#scan)">
+        <animate attributeName="x" values="-240;1280;-240" dur="14s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- corner ticks -->
+    <g stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+      <path d="M1244 28h12M1256 28v12"/>
+      <path d="M28 332v-12M28 320h12"/>
+    </g>
+
+    <!-- left column -->
+    <text x="64" y="92" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="3.5" fill="#5eead4" fill-opacity="0.85">// PROFILE &#183; 0xHARSHDEEP</text>
+
+    <text x="60" y="168" font-family="Segoe UI,Inter,system-ui,-apple-system,sans-serif" font-size="62" font-weight="700" letter-spacing="-1.2" fill="url(#sweep)">Harshdeep Singh</text>
+
+    <text x="64" y="206" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" letter-spacing="0.6" fill="#94a3b8">blue team engineer &#183; detection &#183; response</text>
+
+    <text x="64" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="0.4" fill="#64748b">SOC automation &#183; DFIR &#183; SIEM/SOAR &#183; DevSecOps</text>
+
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" letter-spacing="1.1">
+      <rect x="64" y="258" width="122" height="28" rx="7" fill="#22d3ee" fill-opacity="0.09" stroke="#22d3ee" stroke-opacity="0.32"/>
+      <text x="78" y="276" fill="#7dd3fc">DETECTION</text>
+      <rect x="194" y="258" width="118" height="28" rx="7" fill="#7c3aed" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.32"/>
+      <text x="208" y="276" fill="#c4b5fd">RESPONSE</text>
+      <rect x="320" y="258" width="128" height="28" rx="7" fill="#22d3ee" fill-opacity="0.09" stroke="#22d3ee" stroke-opacity="0.32"/>
+      <text x="334" y="276" fill="#7dd3fc">THREAT HUNT</text>
+    </g>
+
+    <!-- right terminal -->
+    <g>
+      <rect x="716" y="86" width="500" height="188" rx="12" fill="#070c13" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.22"/>
+      <path d="M716 98a12 12 0 0 1 12-12h476a12 12 0 0 1 12 12v18H716z" fill="#0b1220"/>
+      <circle cx="736" cy="101" r="4.5" fill="#f87171" fill-opacity="0.75"/>
+      <circle cx="752" cy="101" r="4.5" fill="#fbbf24" fill-opacity="0.75"/>
+      <circle cx="768" cy="101" r="4.5" fill="#34d399" fill-opacity="0.75"/>
+      <text x="1010" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#475569">zsh &#8212; triage</text>
+
+      <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">
+        <text x="736" y="146" fill="#22d3ee">$</text><text x="752" y="146" fill="#e2e8f0"> whoami</text>
+        <text x="736" y="168" fill="#94a3b8">harshdeep &#183; defender by default</text>
+        <text x="736" y="196" fill="#22d3ee">$</text><text x="752" y="196" fill="#e2e8f0"> cat focus.txt</text>
+        <text x="736" y="218" fill="#94a3b8">alerts &#8594; evidence &#8594; decision</text>
+        <text x="736" y="246" fill="#22d3ee">$</text><text x="752" y="246" fill="#e2e8f0"> ./soc-copilot --mode triage</text>
+        <text x="736" y="266" fill="#34d399">[ok]</text><text x="772" y="266" fill="#64748b">router &#183; rag &#183; approval gate</text>
+        <rect x="1112" y="252" width="8" height="14" fill="#22d3ee" opacity="0.9">
+          <animate attributeName="opacity" values="0.9;0.9;0.1;0.1;0.9" keyTimes="0;0.45;0.5;0.95;1" dur="1.15s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+
+    <!-- bottom rule + pipeline -->
+    <rect x="0" y="322" width="1280" height="1" fill="url(#rule)"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="2.6" fill="#334155">
+      <text x="64" y="344">DETECT</text>
+      <circle cx="134" cy="340" r="2.5" fill="#22d3ee"/>
+      <text x="150" y="344">TRIAGE</text>
+      <circle cx="220" cy="340" r="2.5" fill="#22d3ee"/>
+      <text x="236" y="344">RESPOND</text>
+      <circle cx="314" cy="340" r="2.5" fill="#22d3ee"/>
+      <text x="330" y="344">HARDEN</text>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="18" fill="none" stroke="#22d3ee" stroke-opacity="0.18"/>
+</svg>
