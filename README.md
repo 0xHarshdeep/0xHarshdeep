@@ -113,7 +113,7 @@ currently: triage routing + RAG over ATT&CK / Sigma / NIST
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=0xHarshdeep&bg_color=0D1117&color=7DD3FC&line=A78BFA&point=E2E8F0&area_color=22D3EE&area=true&hide_border=true&custom_title=contribution%20activity" alt="activity graph" width="98%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xHarshdeep&theme=tokyonight" alt="profile summary" width="98%" />
 
 <br />
 
