@@ -86,28 +86,23 @@ instead of trusting it.
 
 <sub>borrowed from the READMEs of [`soc-copilot`](https://github.com/0xHarshdeep/soc-copilot) — the arguments are in the repos, not the marketing.</sub>
 
----
+## by the numbers
 
-## numbers
+| | |
+| :-- | :-- |
+| **620** | labelled alerts in the soc-copilot training set |
+| **41** | numeric features fed to the router — no raw text downstream |
+| **0.70 / 0.35** | confidence thresholds that short-circuit without touching a model |
+| **4** | ATT&CK techniques wired into the SIEM lab (T1059, T1003.001, T1110, T1071) |
+| **5** | CI gates on every commit — secrets, SAST, SCA/container, DAST, triage |
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=0xHarshdeep&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&v=4" alt="github stats" height="165" />
-<img src="https://streak-stats.demolab.com?user=0xHarshdeep&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=7DD3FC&sideLabels=94A3B8&dates=475569&currStreakNum=E2E8F0&sideNums=E2E8F0" alt="streak" height="165" />
-<br />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xHarshdeep&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=94A3B8&v=4" alt="top languages" height="165" />
-
-<br />
-
-<img src="https://raw.githubusercontent.com/0xHarshdeep/0xHarshdeep/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="98%" />
-
-</div>
+<sub>numbers pulled from the repos, not from a vanity graph.</sub>
 
 ---
 
 <div align="center">
 
 <sub>the banner, the pipeline diagram and the verdict queue are hand-built SVG in `assets/` — no generator, no template.</sub>
-<sub>stats cards are third-party; the 3D contribution calendar is rebuilt nightly by a workflow.</sub>
+<sub>the only third-party widgets here are the skill icons.</sub>
 
 </div>
